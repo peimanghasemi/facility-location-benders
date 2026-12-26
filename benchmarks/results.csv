@@ -1,0 +1,21 @@
+instance,method,objective,lower_bound,gap_pct,seconds,iterations,cuts
+euclid_80x150_s1,compact MILP,25145.89,25145.89,0.0,2.99,0,0
+euclid_80x150_s1,Benders,25145.89,25145.89,0.0,1.35,8,714
+euclid_80x150_s1,Benders + in-out,25145.89,25145.89,0.0,0.69,8,1166
+euclid_80x150_s1,Lagrangian + LS,25149.8,24912.3,0.944,0.17,300,0
+euclid_120x200_s2,compact MILP,27218.85,27218.85,0.0,0.49,0,0
+euclid_120x200_s2,Benders,27218.85,27218.85,0.0,0.25,7,820
+euclid_120x200_s2,Benders + in-out,27218.85,27218.85,0.0,0.36,8,1386
+euclid_120x200_s2,Lagrangian + LS,27218.85,27218.85,0.0,0.03,27,0
+uniform_40x80_s1,compact MILP,94012.81,94012.81,0.0,3.75,0,0
+uniform_40x80_s1,Benders,94012.81,94012.81,0.0,1.35,9,308
+uniform_40x80_s1,Benders + in-out,94012.81,94012.81,0.0,1.73,9,505
+uniform_40x80_s1,Lagrangian + LS,94012.81,93262.62,0.798,0.08,300,0
+uniform_50x100_s3,compact MILP,116532.3,116532.3,0.0,11.39,0,0
+uniform_50x100_s3,Benders,116532.3,116532.3,0.0,7.81,12,393
+uniform_50x100_s3,Benders + in-out,116532.3,116532.3,0.0,3.66,10,700
+uniform_50x100_s3,Lagrangian + LS,116532.3,115507.82,0.879,0.12,300,0
+uniform_60x100_s4,compact MILP,117475.37,117475.37,0.0,32.95,0,0
+uniform_60x100_s4,Benders,117475.37,117475.37,0.0,21.58,13,458
+uniform_60x100_s4,Benders + in-out,117475.37,117475.37,0.0,17.89,11,798
+uniform_60x100_s4,Lagrangian + LS,117475.37,115957.57,1.292,0.22,300,0
